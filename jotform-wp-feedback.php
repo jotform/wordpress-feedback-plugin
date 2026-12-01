@@ -9,6 +9,7 @@
 * License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * Author URI: https://www.jotform.com/
 * Version: 1.1.2
+* Text Domain: jotform-feedback-button
 */
 
 // Exit if accessed directly
@@ -39,7 +40,9 @@ class JotformWPFeedback {
                 'jquery-ui-widget',
                 'jquery-ui-mouse',
                 'jquery-ui-draggable'
-            ]
+            ],
+            JWPF_PLUGIN_VERSION,
+            false
         );
     }
 
@@ -80,8 +83,8 @@ class JotformWPFeedback {
 
     public function jwpf_addAdminMenu() {
         add_options_page(
-            esc_html__('Feedback Button'),
-            esc_html__('Feedback Button'),
+            esc_html__('Feedback Button', 'jotform-feedback-button'),
+            esc_html__('Feedback Button', 'jotform-feedback-button'),
             'manage_options',
             'jotform-feedback',
             [$this, 'jwpf_showOptions']
@@ -90,13 +93,13 @@ class JotformWPFeedback {
 
     public function jwpf_showOptions() {
         if (!current_user_can('manage_options')) {
-            wp_die(esc_html__('You do not have sufficient permissions to access this page.'));
+            wp_die(esc_html__('You do not have sufficient permissions to access this page.', 'jotform-feedback-button'));
         }
 
         $options = get_option('buttonOptions');
         if (!$options) {
             $options = [
-                "formTitle" => esc_html__("Feedback"),
+                "formTitle" => esc_html__("Feedback", 'jotform-feedback-button'),
                 "buttonColor" => "#F59202",
                 "labelColor" => "#FFFFFF",
                 "screenAlignment" => "bottom",
@@ -133,4 +136,4 @@ class JotformWPFeedback {
     }
 }
 
-$jotformWPFeedback = new JotformWPFeedback();
+$jwpf_feedback = new JotformWPFeedback();

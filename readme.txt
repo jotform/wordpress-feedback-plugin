@@ -2,8 +2,8 @@
 Contributors: Jotform
 Tags: feedback, feedback button, survey, user feedback, bug report
 Requires at least: 5.3
-Tested up to: 7.1
-Stable tag: 1.1.2
+Tested up to: 7.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.4
@@ -136,6 +136,10 @@ This plugin connects to external services to provide additional functionality an
 4. Feedback Form in Action
 
 == Changelog ==
+= 1.1.3 =
+* Fix: Plugin Check translation, script loading, and variable prefix issues.
+* Update: Tested up to WordPress 7.2.
+
 = 1.1.2 =
 * Update: Tested up to WordPress 7.1 and readme.txt file updated
 

@@ -8,7 +8,7 @@
 * License: GPLv2 or later
 * License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * Author URI: https://www.jotform.com/
-* Version: 1.1.2
+* Version: 1.1.3
 * Text Domain: jotform-feedback-button
 */
 
@@ -17,11 +17,11 @@ if (!defined('ABSPATH')) {
     exit(0);
 }
 
-define('JWPF_PLUGIN_VERSION', '1.1.2');
+define('JWPF_PLUGIN_VERSION', '1.1.3');
 define('JWPF_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('JWPF_PLUGIN_URL', plugin_dir_url(__FILE__));
 
-class JotformWPFeedback {
+class JWPF_Plugin_Feedback {
     public function __construct() {
         add_action('admin_menu', [$this, 'jwpf_addAdminMenu']);
         add_action('admin_enqueue_scripts', [$this,'jwpf_mw_enqueue_form_picker']);
@@ -136,4 +136,4 @@ class JotformWPFeedback {
     }
 }
 
-$jwpf_feedback = new JotformWPFeedback();
+$jwpf_plugin_feedback = new JWPF_Plugin_Feedback();

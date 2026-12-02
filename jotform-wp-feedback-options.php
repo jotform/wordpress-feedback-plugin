@@ -30,8 +30,8 @@ if (!defined('ABSPATH')) {
                     <th scope="row"><?php echo esc_html__("Screen Alignment", 'jotform-feedback-button'); ?></th>
                     <td>
                         <fieldset><legend class="screen-reader-text"><span><?php echo esc_html__("Screen Alignment", 'jotform-feedback-button'); ?></span></legend>
-                            <?php foreach (["top" => esc_html__("Top Side", 'jotform-feedback-button'), "right" => esc_html__("Right Side", 'jotform-feedback-button'), "bottom" => esc_html__("Bottom Side", 'jotform-feedback-button'), "left" => esc_html__("Left Side", 'jotform-feedback-button')] as $jwpf_key => $jwpf_value) { ?>
-                            <label title="<?php echo esc_html($jwpf_value);?>"><input type="radio" name="buttonOptions[screenAlignment]" <?php echo ((@$options["screenAlignment"] == $jwpf_key) ? "checked=checked" : ""); ?> value="<?php echo esc_html($jwpf_key);?>"> <span> <?php echo esc_html($jwpf_value);?></span></label><br>
+                            <?php foreach (["top" => esc_html__("Top Side", 'jotform-feedback-button'), "right" => esc_html__("Right Side", 'jotform-feedback-button'), "bottom" => esc_html__("Bottom Side", 'jotform-feedback-button'), "left" => esc_html__("Left Side", 'jotform-feedback-button')] as $jwpf_plugin_key => $jwpf_plugin_value) { ?>
+                            <label title="<?php echo esc_html($jwpf_plugin_value);?>"><input type="radio" name="buttonOptions[screenAlignment]" <?php echo ((@$options["screenAlignment"] == $jwpf_plugin_key) ? "checked=checked" : ""); ?> value="<?php echo esc_html($jwpf_plugin_key);?>"> <span> <?php echo esc_html($jwpf_plugin_value);?></span></label><br>
                             <?php } ?>
                         </fieldset>
                     </td>
@@ -40,8 +40,8 @@ if (!defined('ABSPATH')) {
                     <th scope="row"><?php echo esc_html__("Horizontal Alignment", 'jotform-feedback-button'); ?></th>
                     <td>
                         <fieldset><legend class="screen-reader-text"><span><?php echo esc_html__("Horizontal Alignment", 'jotform-feedback-button'); ?></span></legend>
-                            <?php foreach (["left" => esc_html__("Left", 'jotform-feedback-button'), "center" => esc_html__("Center", 'jotform-feedback-button'), "right" => esc_html__("Right", 'jotform-feedback-button')] as $jwpf_key => $jwpf_value) { ?>
-                            <label title="<?php echo esc_html($jwpf_value);?>"><input type="radio" name="buttonOptions[horizontalAlignment]" <?php echo esc_html((@$options["horizontalAlignment"] == $jwpf_key) ? "checked=checked" : ""); ?> value="<?php echo esc_html($jwpf_key);?>"> <span> <?php echo esc_html($jwpf_value);?></span></label><br>
+                            <?php foreach (["left" => esc_html__("Left", 'jotform-feedback-button'), "center" => esc_html__("Center", 'jotform-feedback-button'), "right" => esc_html__("Right", 'jotform-feedback-button')] as $jwpf_plugin_key => $jwpf_plugin_value) { ?>
+                            <label title="<?php echo esc_html($jwpf_plugin_value);?>"><input type="radio" name="buttonOptions[horizontalAlignment]" <?php echo esc_html((@$options["horizontalAlignment"] == $jwpf_plugin_key) ? "checked=checked" : ""); ?> value="<?php echo esc_html($jwpf_plugin_key);?>"> <span> <?php echo esc_html($jwpf_plugin_value);?></span></label><br>
                             <?php } ?>
                         </fieldset>
                     </td>
@@ -65,12 +65,12 @@ if (!defined('ABSPATH')) {
                     </td>
                 </tr>
                 <?php
-                $jwpf_css_path = JWPF_PLUGIN_DIR . "/src/css/app.css";
-                if (file_exists($jwpf_css_path)) {
-                    $jwpf_custom_css = file_get_contents($jwpf_css_path);
+                $jwpf_plugin_css_path = JWPF_PLUGIN_DIR . "/src/css/app.css";
+                if (file_exists($jwpf_plugin_css_path)) {
+                    $jwpf_plugin_custom_css = file_get_contents($jwpf_plugin_css_path);
                     wp_register_style('jotform-feedback-button-style', false, [], JWPF_PLUGIN_VERSION);
                     wp_enqueue_style('jotform-feedback-button-style');
-                    wp_add_inline_style('jotform-feedback-button-style', $jwpf_custom_css);
+                    wp_add_inline_style('jotform-feedback-button-style', $jwpf_plugin_custom_css);
                 }
                 ?>
                 <tr valign="top">

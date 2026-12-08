@@ -1,14 +1,14 @@
 <?php
 
 /**
-* Plugin Name: Feedback Button - Jotform
+* Plugin Name: Feedback Button
 * Plugin URI: http://wordpress.org/plugins/jotform-feedback-button/
 * Description: Display a beautiful feedback button on the side of your blog. When a reader clicks on it a feedback form pops up. Completely customizable.
 * Author: Jotform
 * License: GPLv2 or later
 * License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * Author URI: https://www.jotform.com/
-* Version: 1.1.3
+* Version: 1.1.4
 * Text Domain: jotform-feedback-button
 */
 
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit(0);
 }
 
-define('JWPF_PLUGIN_VERSION', '1.1.3');
+define('JWPF_PLUGIN_VERSION', '1.1.4');
 define('JWPF_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('JWPF_PLUGIN_URL', plugin_dir_url(__FILE__));
 

@@ -1,9 +1,9 @@
-=== Feedback Button - Jotform ===
+=== Feedback Button ===
 Contributors: Jotform
 Tags: feedback, feedback button, survey, user feedback, bug report
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.4
@@ -69,7 +69,7 @@ It’s the simplest way to keep your website connected to your audience.
 1. Download repo's tarball/zip and extract it to your WordPress's Plugins folder ({wordpress-folder}/wp-content/plugins)
 2. Enter your WordPress Administrator panel (http://my-wordpress.url/wp-admin)
 3. Activate plugin under Plugins section
-4. Go to settings page of plugin (Settings -> Jotform Feedback Button)
+4. Go to Settings -> Feedback Button.
 5. Enter your form ID (or select with magnifier icon from your Jotform account)
 6. Customize as needed (colors, positions, button titles, etc.).
 7. Save your settings
@@ -136,6 +136,10 @@ This plugin connects to external services to provide additional functionality an
 4. Feedback Form in Action
 
 == Changelog ==
+= 1.1.4 =
+* Renamed the plugin to Feedback Button.
+* Updated the plugin icons.
+
 = 1.1.3 =
 * Fix: Plugin Check translation, script loading, and variable prefix issues.
 * Update: Tested up to WordPress 7.2.
